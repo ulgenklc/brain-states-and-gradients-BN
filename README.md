@@ -88,13 +88,10 @@ Statistical notes:
 
 ## Citation
 
-If you use these notebooks, please cite:
+If you use these notebooks, please cite the paper
 
-> [Author list]. Metabolic state aberrantly shapes brain-state dynamics and cortical gradient organization in bulimia nervosa. [Journal, year, DOI].
+> Aberrant effects of eating on brain-state dynamics and cortical gradient organization in bulimia nervosa
 
-The gradient analysis uses BrainSpace:
-
-> Vos de Wael R, et al. BrainSpace: a toolbox for the analysis of macroscale gradients in neuroimaging and connectomics datasets. Communications Biology (2020).
 
 ## License
 
