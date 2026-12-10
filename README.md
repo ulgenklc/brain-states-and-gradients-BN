@@ -5,7 +5,7 @@ Two stand-alone Jupyter notebooks that walk through the analysis pipeline used i
 1. `brain_states.ipynb` clusters fMRI frames into recurring brain states with k-medoids, computes state metrics for every scan, and compares them between groups and sessions.
 2. `cortical_gradients.ipynb` builds functional connectivity gradients, aligns them across scans, and asks how brain states, networks and the gradient axes differ between groups and sessions.
 
-Both notebooks run on simulated data, so they work out of the box and contain no participant data. The simulated brain data carry no built-in group or session effect, which means the group and session results are expected to be null apart from chance. The notebooks are a working template for the methods, not a reproduction of the findings in the paper.
+Both notebooks run on simulated data, so they work out of the box and contain no participant data. The simulated brain data carry no built-in group or session effect, which means the group and session results are expected to be null apart from chance. **The notebooks are a working template for the methods, not a reproduction of the findings in the paper.**
 
 ## Repository contents
 
