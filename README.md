@@ -45,7 +45,7 @@ Install the packages:
 pip install numpy pandas scipy matplotlib seaborn statsmodels patsy pingouin scikit-learn-extra brainspace
 ```
 
-`scikit-learn-extra` is only needed for real k-medoids clustering, and `brainspace` only for real gradients (it also installs `vtk`, a large download). The notebooks were last run with Python 3.13, numpy 2.5, pandas 3.0, scipy 1.18, matplotlib 3.11, seaborn 0.13, statsmodels 0.15.0, pingouin 0.7.0, scikit-learn-extra 0.3.1 and brainspace 0.3.0.
+`scikit-learn-extra` is only needed for real k-medoids clustering, and `brainspace` only for real gradients (it also installs `vtk`, a large download). 
 
 Run `brain_states.ipynb` first, then `cortical_gradients.ipynb`. The gradient notebook reads `brain_states_K5.pickle`, which is included in the repository, so it can also be run on its own.
 
