@@ -87,14 +87,10 @@ Statistical notes:
 
 ## Citation
 
-If you use these notebooks, please cite the paper
+If you use these notebooks, please cite the paper:
 
 > Aberrant effects of eating on brain-state dynamics and cortical gradient organization in bulimia nervosa
 
-
-## License
-
-[Choose a license, for example MIT, and add it as a `LICENSE` file.]
 
 ## Contact
 
