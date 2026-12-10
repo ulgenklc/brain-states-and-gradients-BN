@@ -14,7 +14,6 @@ Both notebooks run on simulated data, so they work out of the box and contain no
 | `brain_states.ipynb` | Brain-state (k-medoids) tutorial |
 | `cortical_gradients.ipynb` | Cortical gradient tutorial |
 | `brain_states_K5.pickle` | State means saved by `brain_states.ipynb` and read by `cortical_gradients.ipynb` |
-| `README.md` | This file |
 
 ## What each notebook covers
 
